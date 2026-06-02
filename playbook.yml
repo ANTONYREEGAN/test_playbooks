@@ -1,5 +1,5 @@
 - name: Install MariaDB
-  hosts: ubuntu
+  hosts: all
   become: yes
 
   roles:
